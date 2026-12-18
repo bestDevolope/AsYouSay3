@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.asyousay.app"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.asyousay.app"
         minSdk = 26
